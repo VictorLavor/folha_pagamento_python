@@ -9,6 +9,8 @@ def desconto_inss(salario_bruto):
         return salario_bruto * 0.12
     elif 4190.84 < salario_bruto < 8157.41:
         return salario_bruto * 0.14
+    else:
+        return 951.62
 
 def desconto_ir(salario_bruto):
     if 2259.21 <= salario_bruto <= 2826.65:
